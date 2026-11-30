@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T09:32:43.873240",
+    "newCount": 2,
+    "updatedCount": 0,
+    "totalCount": 453,
+    "newPolicies": [
+      "nhsa-f9cdaec3",
+      "shanghai-chinatax-bd4565c3"
+    ],
+    "summary": "新增 2 条政策"
+  },
+  {
     "date": "2026-11-27",
     "timestamp": "2026-11-27T09:41:40.951513",
     "newCount": 5,
