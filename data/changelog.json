@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:30:41.733552",
+    "newCount": 4,
+    "updatedCount": 0,
+    "totalCount": 462,
+    "newPolicies": [
+      "mohrss-e37c377a",
+      "govcn-d79598f0",
+      "nhsa-46a1ddc3",
+      "nhsa-4e035980"
+    ],
+    "summary": "新增 4 条政策"
+  },
+  {
     "date": "2026-12-01",
     "timestamp": "2026-12-01T17:09:02.691789",
     "newCount": 5,
