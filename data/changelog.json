@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T01:52:10.875897",
+    "newCount": 2,
+    "updatedCount": 0,
+    "totalCount": 464,
+    "newPolicies": [
+      "nhsa-208cd4a3",
+      "guangdong-chinatax-d8960ccc"
+    ],
+    "summary": "新增 2 条政策"
+  },
+  {
     "date": "2026-12-02",
     "timestamp": "2026-12-02T22:30:41.733552",
     "newCount": 4,
