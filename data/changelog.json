@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T12:26:57.417356",
+    "newCount": 1,
+    "updatedCount": 0,
+    "totalCount": 469,
+    "newPolicies": [
+      "mohrss-0d2afc4f"
+    ],
+    "summary": "新增 1 条政策"
+  },
+  {
     "date": "2026-12-08",
     "timestamp": "2026-12-08T11:45:54.626589",
     "newCount": 1,
