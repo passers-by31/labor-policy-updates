@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T07:01:10.288633",
+    "newCount": 2,
+    "updatedCount": 0,
+    "totalCount": 494,
+    "newPolicies": [
+      "guangdong-chinatax-5b6b52fe",
+      "shanghai-chinatax-ee229978"
+    ],
+    "summary": "新增 2 条政策"
+  },
+  {
     "date": "2026-12-22",
     "timestamp": "2026-12-22T07:26:37.670970",
     "newCount": 1,
