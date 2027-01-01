@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T08:02:24.636634",
+    "newCount": 4,
+    "updatedCount": 0,
+    "totalCount": 514,
+    "newPolicies": [
+      "govcn-fbcbe817",
+      "govcn-f5874e26",
+      "nhsa-ed0b08e7",
+      "guangdong-chinatax-b6f2f3e7"
+    ],
+    "summary": "新增 4 条政策"
+  },
+  {
     "date": "2026-12-31",
     "timestamp": "2026-12-31T07:49:02.347244",
     "newCount": 3,
